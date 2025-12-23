@@ -1,0 +1,2756 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- End Google font -->
+    <title>Shoes, Boots & Footwear</title>
+  </head>
+  <body>
+    <!-- Header -->
+    <div id="header"></div>
+    <!-- End Header -->
+    <!-- Announcement-image -->
+    <picture class="w-full h-fit">
+      <source
+        class="w-full h-full object-cover object-center"
+        media="(min-width: 768px)"
+        srcset="./src/images/announcement-image.jpeg"
+        alt="Large Annoucement image"
+      />
+      <img
+        class="w-full h-full object-cover object-center"
+        src="./src/images/small-announcement-image.jpeg"
+        alt="Small Annoucement image"
+      />
+    </picture>
+    <!-- End Announcement-image -->
+    <!-- Text and Description -->
+    <section class="w-full mb-20">
+      <div id="" class="container mx-auto">
+        <!-- Texts block -->
+        <div
+          class="w-full flex flex-col justify-center items-center gap-4 py-10"
+        >
+          <h1
+            class="w-full text-center text-2xl font-medium sm:text-4xl lg:text-[40px]"
+          >
+            Kids
+          </h1>
+          <p
+            class="w-full text-center text-xs font-normal line-clamp-1 sm:line-clamp-none"
+          >
+            Add some fun into their footwear collection with the latest kids’
+            shoes on the block at OFFICE. From back-to-school staples to
+            summer-holiday must-haves, shop trainers, boots, sandals and shoes
+            for boys and girls in playful designs they’ll daydream about.
+          </p>
+          <div
+            class="hidden sm:w-full sm:flex sm:justify-center sm:items-center sm:gap-4 sm:py-5"
+          >
+            <a class="text-sm font-normal" href="#">Trainers</a> |
+            <a class="text-sm font-normal" href="#">Boots</a> |
+            <a class="text-sm font-normal" href="#">Sandals</a> |
+            <a class="text-sm font-normal" href="#">Wellies</a> |
+            <a class="text-sm font-normal" href="#">Shoes</a>
+          </div>
+          <div
+            class="hidden sm:w-full sm:flex sm:justify-center sm:items-center sm:gap-4 sm:py-5"
+          >
+            <a class="text-sm font-normal" href="#">Trainers</a> |
+            <a class="text-sm font-normal" href="#">Boots</a> |
+            <a class="text-sm font-normal" href="#">Sandals</a> |
+            <a class="text-sm font-normal" href="#">Wellies</a> |
+            <a class="text-sm font-normal" href="#">Shoes</a>
+          </div>
+        </div>
+        <!-- Filters -->
+        <div class="py-5 w-full">
+          <!-- on small device -->
+          <div class="w-full flex justify-between items-center py-10 lg:hidden">
+            <div class="w-full">
+              <button
+                id="sort-bySmall"
+                class="px-5 py-2 border border-gray-200 rounded-sm cursor-pointer text-sm lg:hidden"
+              >
+                Sort by
+              </button>
+              <!-- Hidden Sortby on small screen -->
+              <div
+                id="sort-bySmallBlock"
+                class="w-full absolute top-0 right-0 left-0 z-30 bg-gray-50 h-0 overflow-hidden duration-700 ease-in-out transition-discrete"
+              >
+                <div
+                  class="bg-orange-200 w-full flex justify-between items-center rounded-sm cursor-pointer text-white h-16 px-4"
+                >
+                  <span class="text-sm font-normal text-gray-800">Sort by</span>
+                  <span id="sort-bySmallCloseIcon" class="w-4 h-4 block">
+                    <img
+                      class="w-full h-full object-cover object-center block overflow-hidden"
+                      src="./src/svgs/close.svg"
+                      alt="close icon"
+                    />
+                  </span>
+                </div>
+                <div
+                  class="w-full px-4 flex flex-col justify-center items-start py-10 gap-3"
+                >
+                  <span
+                    class="lg:flex lg:justify-start lg:items-center lg:gap-2"
+                  >
+                    <input type="radio" />
+                    <label class="lg:text-xs lg:font-normal">Recommended</label>
+                  </span>
+                  <span
+                    class="lg:flex lg:justify-start lg:items-center lg:gap-2"
+                  >
+                    <input type="radio" />
+                    <label class="lg:text-xs lg:font-normal">What's New</label>
+                  </span>
+                  <span
+                    class="lg:flex lg:justify-start lg:items-center lg:gap-2"
+                  >
+                    <input type="radio" />
+                    <label class="lg:text-xs lg:font-normal"
+                      >Price (High - Low)</label
+                    >
+                  </span>
+                  <span
+                    class="lg:flex lg:justify-start lg:items-center lg:gap-2"
+                  >
+                    <input type="radio" />
+                    <label class="lg:text-xs lg:font-normal"
+                      >Price (Low - High)</label
+                    >
+                  </span>
+                  <span
+                    class="lg:flex lg:justify-start lg:items-center lg:gap-2"
+                  >
+                    <input type="radio" />
+                    <label class="lg:text-xs lg:font-normal"
+                      >Brand (a - z)</label
+                    >
+                  </span>
+                </div>
+              </div>
+            </div>
+            <span class="w-full text-xs font-normal text-center lg:hidden"
+              >287 items</span
+            >
+            <!-- Filter on small device -->
+            <div>
+              <button
+                id="filterSmall"
+                class="px-5 py-2 border border-gray-200 rounded-sm cursor-pointer text-sm lg:hidden"
+              >
+                Filter
+              </button>
+              <!-- FIlter block on small device -->
+              <div
+                id="filterSmallBlock"
+                class="w-full absolute h-0 overflow-hidden top-0 right-0 left-0 z-30 duration-700 bg-gray-50 ease-in-out transition-discrete"
+              >
+                <div
+                  class="bg-orange-200 w-full flex justify-between items-center rounded-sm cursor-pointer text-white h-16 px-4"
+                >
+                  <span class="text-sm font-normal text-gray-800"
+                    >Filter by</span
+                  >
+                  <span id="filterSmallCloseIcon" class="w-4 h-4 block">
+                    <img
+                      class="w-full h-full object-cover object-center block overflow-hidden"
+                      src="./src/svgs/close.svg"
+                      alt="close icon"
+                    />
+                  </span>
+                </div>
+                <div
+                  class="w-full px-4 flex flex-col justify-center items-start py-10 gap-3"
+                >
+                  <div
+                    class="w-full flex justify-between items-center border-b border-gray-400 pb-3"
+                  >
+                    <span class="text-xs font-normal text-gray-600"
+                      >Selected (0)</span
+                    >
+                    <span class="text-xs font-normal text-gray-600"
+                      >clear all</span
+                    >
+                  </div>
+                  <div class="w-full">
+                    <!-- Filter card -->
+                    <div class="w-full filterCard">
+                      <!-- Header filter card -->
+                      <div
+                        class="w-full flex justify-between items-center py-4 border-b border-gray-100"
+                      >
+                        <span class="text-sm font-normal block text-gray-800"
+                          >Shoe type</span
+                        >
+                        <div class="w-fit">
+                          <span class="w-4 h-4 block">
+                            <img
+                              class="w-full h-full object-cover object-center block overflow-hidden"
+                              src="./src/svgs/plus.svg"
+                              alt="plus icon"
+                            />
+                          </span>
+                          <span class="w-4 h-4 hidden">
+                            <img
+                              class="w-full h-full object-cover object-center block overflow-hidden"
+                              src="./src/svgs/minus.svg"
+                              alt="plus icon"
+                            />
+                          </span>
+                        </div>
+                      </div>
+                      <!-- Body filter card -->
+                      <div
+                        class="w-full flex-col justify-center items-center gap-3 h-fit hidden my-5"
+                      >
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="lg:text-xs lg:font-normal lg:text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                      </div>
+                    </div>
+                    <div class="w-full filterCard">
+                      <!-- Header filter card -->
+                      <div
+                        class="w-full flex justify-between items-center py-4 border-b border-gray-100"
+                      >
+                        <span class="text-sm font-normal block text-gray-800"
+                          >Shoe type</span
+                        >
+                        <div class="w-fit">
+                          <span class="w-4 h-4 block">
+                            <img
+                              class="w-full h-full object-cover object-center block overflow-hidden"
+                              src="./src/svgs/plus.svg"
+                              alt="plus icon"
+                            />
+                          </span>
+                          <span class="w-4 h-4 hidden">
+                            <img
+                              class="w-full h-full object-cover object-center block overflow-hidden"
+                              src="./src/svgs/minus.svg"
+                              alt="plus icon"
+                            />
+                          </span>
+                        </div>
+                      </div>
+                      <!-- Body filter card -->
+                      <div
+                        class="w-full flex-col justify-center items-center gap-3 h-fit hidden my-5"
+                      >
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                      </div>
+                    </div>
+                    <div class="w-full filterCard">
+                      <!-- Header filter card -->
+                      <div
+                        class="w-full flex justify-between items-center py-4 border-b border-gray-100"
+                      >
+                        <span class="text-sm font-normal block text-gray-800"
+                          >Shoe type</span
+                        >
+                        <div class="w-fit">
+                          <span class="w-4 h-4 block">
+                            <img
+                              class="w-full h-full object-cover object-center block overflow-hidden"
+                              src="./src/svgs/plus.svg"
+                              alt="plus icon"
+                            />
+                          </span>
+                          <span class="w-4 h-4 hidden">
+                            <img
+                              class="w-full h-full object-cover object-center block overflow-hidden"
+                              src="./src/svgs/minus.svg"
+                              alt="plus icon"
+                            />
+                          </span>
+                        </div>
+                      </div>
+                      <!-- Body filter card -->
+                      <div
+                        class="w-full flex-col justify-center items-center gap-3 h-fit hidden my-5"
+                      >
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                      </div>
+                    </div>
+                    <div class="w-full filterCard">
+                      <!-- Header filter card -->
+                      <div
+                        class="w-full flex justify-between items-center py-4 border-b border-gray-100"
+                      >
+                        <span class="text-sm font-normal block text-gray-800"
+                          >Shoe type</span
+                        >
+                        <div class="w-fit">
+                          <span class="w-4 h-4 block">
+                            <img
+                              class="w-full h-full object-cover object-center block overflow-hidden"
+                              src="./src/svgs/plus.svg"
+                              alt="plus icon"
+                            />
+                          </span>
+                          <span class="w-4 h-4 hidden">
+                            <img
+                              class="w-full h-full object-cover object-center block overflow-hidden"
+                              src="./src/svgs/minus.svg"
+                              alt="plus icon"
+                            />
+                          </span>
+                        </div>
+                      </div>
+                      <!-- Body filter card -->
+                      <div
+                        class="w-full flex-col justify-center items-center gap-3 h-fit hidden my-5"
+                      >
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                      </div>
+                    </div>
+                    <div class="w-full filterCard">
+                      <!-- Header filter card -->
+                      <div
+                        class="w-full flex justify-between items-center py-4 border-b border-gray-100"
+                      >
+                        <span class="text-sm font-normal block text-gray-800"
+                          >Shoe type</span
+                        >
+                        <div class="w-fit">
+                          <span class="w-4 h-4 block">
+                            <img
+                              class="w-full h-full object-cover object-center block overflow-hidden"
+                              src="./src/svgs/plus.svg"
+                              alt="plus icon"
+                            />
+                          </span>
+                          <span class="w-4 h-4 hidden">
+                            <img
+                              class="w-full h-full object-cover object-center block overflow-hidden"
+                              src="./src/svgs/minus.svg"
+                              alt="plus icon"
+                            />
+                          </span>
+                        </div>
+                      </div>
+                      <!-- Body filter card -->
+                      <div
+                        class="w-full flex-col justify-center items-center gap-3 h-fit hidden my-5"
+                      >
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                      </div>
+                    </div>
+                    <div class="w-full filterCard">
+                      <!-- Header filter card -->
+                      <div
+                        class="w-full flex justify-between items-center py-4 border-b border-gray-100"
+                      >
+                        <span class="text-sm font-normal block text-gray-800"
+                          >Shoe type</span
+                        >
+                        <div class="w-fit">
+                          <span class="w-4 h-4 block">
+                            <img
+                              class="w-full h-full object-cover object-center block overflow-hidden"
+                              src="./src/svgs/plus.svg"
+                              alt="plus icon"
+                            />
+                          </span>
+                          <span class="w-4 h-4 hidden">
+                            <img
+                              class="w-full h-full object-cover object-center block overflow-hidden"
+                              src="./src/svgs/minus.svg"
+                              alt="plus icon"
+                            />
+                          </span>
+                        </div>
+                      </div>
+                      <!-- Body filter card -->
+                      <div
+                        class="w-full flex-col justify-center items-center gap-3 h-fit hidden my-5"
+                      >
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                      </div>
+                    </div>
+                    <div class="w-full filterCard">
+                      <!-- Header filter card -->
+                      <div
+                        class="w-full flex justify-between items-center py-4 border-b border-gray-100"
+                      >
+                        <span class="text-sm font-normal block text-gray-800"
+                          >Shoe type</span
+                        >
+                        <div class="w-fit">
+                          <span class="w-4 h-4 block">
+                            <img
+                              class="w-full h-full object-cover object-center block overflow-hidden"
+                              src="./src/svgs/plus.svg"
+                              alt="plus icon"
+                            />
+                          </span>
+                          <span class="w-4 h-4 hidden">
+                            <img
+                              class="w-full h-full object-cover object-center block overflow-hidden"
+                              src="./src/svgs/minus.svg"
+                              alt="plus icon"
+                            />
+                          </span>
+                        </div>
+                      </div>
+                      <!-- Body filter card -->
+                      <div
+                        class="w-full flex-col justify-center items-center gap-3 h-fit hidden my-5"
+                      >
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                        <span
+                          class="w-full flex justify-start items-center gap-4"
+                        >
+                          <input type="radio" name="shoe-type" id="" />
+                          <label
+                            class="text-xs font-normal text-gray-800"
+                            for=""
+                            >Shoe type</label
+                          >
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Apply btn -->
+                <div class="px-4">
+                  <button class="w-full py-3 bg-blue-700 text-white rounded-sm">
+                    Apply
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- End on small device -->
+          <!-- on larger device -->
+          <div
+            class="hidden lg:flex lg:justify-between lg:items-center lg:gap-4"
+          >
+            <!-- Show filters on large screen -->
+            <div
+              id="filterLargeScreen"
+              class="lg:w-full lg:flex lg:justify-start lg:items-center"
+            >
+              <span
+                class="lg:w-4 lg:h-4 lg:block lg:rotate-0 lg:duration-500 lg:ease-in-out"
+              >
+                <img
+                  class="lg:w-full lg:h-full lg:object-center lg:object-cover lg:block"
+                  src="./src/svgs/chevron-right.svg"
+                  alt="chevron-right"
+                />
+              </span>
+              <span class="lg:text-xs lg:font-medium lg:cursor-pointer"
+                >Show filters</span
+              >
+            </div>
+            <!-- Breadcrumb -->
+            <div
+              class="lg:w-full lg:flex lg:justify-center lg:items-center lg:gap-2"
+            >
+              <span class="lg:text-xs lg:font-normal lg:block">Home</span>
+              <span class=""> > </span>
+              <span class="lg:text-xs lg:font-normal lg:block">Womens</span>
+              <span> > </span>
+              <a class="lg:text-xs lg:font-semibold lg:block" href="#"
+                >Festival Shoes</a
+              >
+            </div>
+            <!-- Sort by on large screen -->
+            <div id="sortByLargeScreen" class="lg:w-full lg:relative">
+              <div class="lg:w-full lg:flex lg:justify-end lg:items-center">
+                <span
+                  class="lg:w-4 lg:h-4 lg:block lg:rotate-0 lg:duration-500 lg:ease-in-out lg:transition-transform"
+                >
+                  <img
+                    class="lg:w-full lg:h-full lg:object-center lg:object-cover lg:block"
+                    src="./src/svgs/chevron-right.svg"
+                    alt="chevron-right"
+                  />
+                </span>
+                <span class="lg:text-xs lg:font-medium lg:cursor-pointer"
+                  >Sort by: Recommended</span
+                >
+              </div>
+              <!-- Sort by block  -->
+              <div
+                class="lg:absolute lg:top-5 lg:z-20 lg:right-0 lg:flex lg:h-0 lg:overflow-hidden lg:opacity-0 lg:px-6 lg:bg-white lg:shadow-2xl lg:w-fit lg:rounded-sm lg:flex-col lg:justify-center lg:gap-3 lg:border lg:border-gray-100 lg:duration-700 lg:ease-in-out transition-discrete"
+              >
+                <span class="lg:flex lg:justify-start lg:items-center lg:gap-2">
+                  <input type="radio" />
+                  <label class="lg:text-xs lg:font-normal">Recommended</label>
+                </span>
+                <span class="lg:flex lg:justify-start lg:items-center lg:gap-2">
+                  <input type="radio" />
+                  <label class="lg:text-xs lg:font-normal">What's New</label>
+                </span>
+                <span class="lg:flex lg:justify-start lg:items-center lg:gap-2">
+                  <input type="radio" />
+                  <label class="lg:text-xs lg:font-normal"
+                    >Price (High - Low)</label
+                  >
+                </span>
+                <span class="lg:flex lg:justify-start lg:items-center lg:gap-2">
+                  <input type="radio" />
+                  <label class="lg:text-xs lg:font-normal"
+                    >Price (Low - High)</label
+                  >
+                </span>
+                <span class="lg:flex lg:justify-start lg:items-center lg:gap-2">
+                  <input type="radio" />
+                  <label class="lg:text-xs lg:font-normal">Brand (a - z)</label>
+                </span>
+              </div>
+            </div>
+          </div>
+          <!-- End on larger device -->
+        </div>
+        <!-- End Filters -->
+        <!-- Collections products -->
+        <div class="lg:flex">
+          <!-- Show Filter block -->
+          <div
+            id="filterBlock"
+            class="hidden lg:block lg:w-0 lg:px-0 lg:overflow-hidden lg:opacity-0 lg:duration-700 lg:ease-in-out lg:transition-discrete"
+          >
+            <!-- Show filter head -->
+            <div
+              class="lg:w-full lg:flex lg:justify-between lg:items-center lg:mb-5"
+            >
+              <span class="lg:text-xs lg:font-light lg:text-gray-800"
+                >287 items</span
+              >
+              <span
+                class="lg:text-xs lg:font-normal lg:text-gray-800 lg:underline lg:cursor-pointer"
+                >Clear all</span
+              >
+            </div>
+            <!-- Show filter body -->
+            <div class="lg:mt-5 lg:flex lg:flex-col lg:gap-4">
+              <!-- Show filter card -->
+              <div class="filterMenu cursor-pointer">
+                <div
+                  class="hidden lg:w-full lg:flex lg:justify-start lg:items-center gap-2 lg:py-2"
+                >
+                  <div class="hidden lg:block lg:w-fit">
+                    <span class="hidden lg:w-4 lg:h-4 lg:block">
+                      <img
+                        class="lg:w-full lg:h-full lg:object-cover lg:object-center lg:block lg:overflow-hidden"
+                        src="./src/svgs/plus.svg"
+                        alt="plus icon"
+                      />
+                    </span>
+                    <span class="lg:w-4 lg:h-4 lg:hidden">
+                      <img
+                        class="lg:w-full lg:h-full lg:object-cover lg:object-center lg:block lg:overflow-hidden"
+                        src="./src/svgs/minus.svg"
+                        alt="plus icon"
+                      />
+                    </span>
+                  </div>
+                  <span
+                    class="hidden lg:text-xs lg:font-medium lg:block lg:text-gray-950"
+                    >Shoe type</span
+                  >
+                </div>
+                <!-- Body filter card -->
+                <div
+                  class="lg:w-full lg:flex-col lg:justify-center lg:items-center lg:h-fit lg:my-2 lg:px-4 lg:hidden"
+                >
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                </div>
+              </div>
+              <div class="filterMenu cursor-pointer">
+                <div
+                  class="hidden lg:w-full lg:flex lg:justify-start lg:items-center gap-2 lg:py-2"
+                >
+                  <div class="hidden lg:block lg:w-fit">
+                    <span class="hidden lg:w-4 lg:h-4 lg:block">
+                      <img
+                        class="lg:w-full lg:h-full lg:object-cover lg:object-center lg:block lg:overflow-hidden"
+                        src="./src/svgs/plus.svg"
+                        alt="plus icon"
+                      />
+                    </span>
+                    <span class="lg:w-4 lg:h-4 lg:hidden">
+                      <img
+                        class="lg:w-full lg:h-full lg:object-cover lg:object-center lg:block lg:overflow-hidden"
+                        src="./src/svgs/minus.svg"
+                        alt="plus icon"
+                      />
+                    </span>
+                  </div>
+                  <span
+                    class="hidden lg:text-xs lg:font-medium lg:block lg:text-gray-950"
+                    >Shoe type</span
+                  >
+                </div>
+                <!-- Body filter card -->
+                <div
+                  class="lg:w-full lg:flex-col lg:justify-center lg:items-center lg:h-fit lg:my-2 lg:px-4 lg:hidden"
+                >
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                </div>
+              </div>
+              <div class="filterMenu cursor-pointer">
+                <div
+                  class="hidden lg:w-full lg:flex lg:justify-start lg:items-center gap-2 lg:py-2"
+                >
+                  <div class="hidden lg:block lg:w-fit">
+                    <span class="hidden lg:w-4 lg:h-4 lg:block">
+                      <img
+                        class="lg:w-full lg:h-full lg:object-cover lg:object-center lg:block lg:overflow-hidden"
+                        src="./src/svgs/plus.svg"
+                        alt="plus icon"
+                      />
+                    </span>
+                    <span class="lg:w-4 lg:h-4 lg:hidden">
+                      <img
+                        class="lg:w-full lg:h-full lg:object-cover lg:object-center lg:block lg:overflow-hidden"
+                        src="./src/svgs/minus.svg"
+                        alt="plus icon"
+                      />
+                    </span>
+                  </div>
+                  <span
+                    class="hidden lg:text-xs lg:font-medium lg:block lg:text-gray-950"
+                    >Shoe type</span
+                  >
+                </div>
+                <!-- Body filter card -->
+                <div
+                  class="lg:w-full lg:flex-col lg:justify-center lg:items-center lg:h-fit lg:my-2 lg:px-4 lg:hidden"
+                >
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                </div>
+              </div>
+              <div class="filterMenu cursor-pointer">
+                <div
+                  class="hidden lg:w-full lg:flex lg:justify-start lg:items-center gap-2 lg:py-2"
+                >
+                  <div class="hidden lg:block lg:w-fit">
+                    <span class="hidden lg:w-4 lg:h-4 lg:block">
+                      <img
+                        class="lg:w-full lg:h-full lg:object-cover lg:object-center lg:block lg:overflow-hidden"
+                        src="./src/svgs/plus.svg"
+                        alt="plus icon"
+                      />
+                    </span>
+                    <span class="lg:w-4 lg:h-4 lg:hidden">
+                      <img
+                        class="lg:w-full lg:h-full lg:object-cover lg:object-center lg:block lg:overflow-hidden"
+                        src="./src/svgs/minus.svg"
+                        alt="plus icon"
+                      />
+                    </span>
+                  </div>
+                  <span
+                    class="hidden lg:text-xs lg:font-medium lg:block lg:text-gray-950"
+                    >Shoe type</span
+                  >
+                </div>
+                <!-- Body filter card -->
+                <div
+                  class="lg:w-full lg:flex-col lg:justify-center lg:items-center lg:h-fit lg:my-2 lg:px-4 lg:hidden"
+                >
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                </div>
+              </div>
+              <div class="filterMenu cursor-pointer">
+                <div
+                  class="hidden lg:w-full lg:flex lg:justify-start lg:items-center gap-2 lg:py-2"
+                >
+                  <div class="hidden lg:block lg:w-fit">
+                    <span class="hidden lg:w-4 lg:h-4 lg:block">
+                      <img
+                        class="lg:w-full lg:h-full lg:object-cover lg:object-center lg:block lg:overflow-hidden"
+                        src="./src/svgs/plus.svg"
+                        alt="plus icon"
+                      />
+                    </span>
+                    <span class="lg:w-4 lg:h-4 lg:hidden">
+                      <img
+                        class="lg:w-full lg:h-full lg:object-cover lg:object-center lg:block lg:overflow-hidden"
+                        src="./src/svgs/minus.svg"
+                        alt="plus icon"
+                      />
+                    </span>
+                  </div>
+                  <span
+                    class="hidden lg:text-xs lg:font-medium lg:block lg:text-gray-950"
+                    >Shoe type</span
+                  >
+                </div>
+                <!-- Body filter card -->
+                <div
+                  class="lg:w-full lg:flex-col lg:justify-center lg:items-center lg:h-fit lg:my-2 lg:px-4 lg:hidden"
+                >
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                </div>
+              </div>
+              <div class="filterMenu cursor-pointer">
+                <div
+                  class="hidden lg:w-full lg:flex lg:justify-start lg:items-center gap-2 lg:py-2"
+                >
+                  <div class="hidden lg:block lg:w-fit">
+                    <span class="hidden lg:w-4 lg:h-4 lg:block">
+                      <img
+                        class="lg:w-full lg:h-full lg:object-cover lg:object-center lg:block lg:overflow-hidden"
+                        src="./src/svgs/plus.svg"
+                        alt="plus icon"
+                      />
+                    </span>
+                    <span class="lg:w-4 lg:h-4 lg:hidden">
+                      <img
+                        class="lg:w-full lg:h-full lg:object-cover lg:object-center lg:block lg:overflow-hidden"
+                        src="./src/svgs/minus.svg"
+                        alt="plus icon"
+                      />
+                    </span>
+                  </div>
+                  <span
+                    class="hidden lg:text-xs lg:font-medium lg:block lg:text-gray-950"
+                    >Shoe type</span
+                  >
+                </div>
+                <!-- Body filter card -->
+                <div
+                  class="lg:w-full lg:flex-col lg:justify-center lg:items-center lg:h-fit lg:my-2 lg:px-4 lg:hidden"
+                >
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                </div>
+              </div>
+              <div class="filterMenu cursor-pointer">
+                <div
+                  class="hidden lg:w-full lg:flex lg:justify-start lg:items-center gap-2 lg:py-2"
+                >
+                  <div class="hidden lg:block lg:w-fit">
+                    <span class="hidden lg:w-4 lg:h-4 lg:block">
+                      <img
+                        class="lg:w-full lg:h-full lg:object-cover lg:object-center lg:block lg:overflow-hidden"
+                        src="./src/svgs/plus.svg"
+                        alt="plus icon"
+                      />
+                    </span>
+                    <span class="lg:w-4 lg:h-4 lg:hidden">
+                      <img
+                        class="lg:w-full lg:h-full lg:object-cover lg:object-center lg:block lg:overflow-hidden"
+                        src="./src/svgs/minus.svg"
+                        alt="plus icon"
+                      />
+                    </span>
+                  </div>
+                  <span
+                    class="hidden lg:text-xs lg:font-medium lg:block lg:text-gray-950"
+                    >Shoe type</span
+                  >
+                </div>
+                <!-- Body filter card -->
+                <div
+                  class="lg:w-full lg:flex-col lg:justify-center lg:items-center lg:h-fit lg:my-2 lg:px-4 lg:hidden"
+                >
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                  <span
+                    class="lg:w-full lg:flex lg:justify-start lg:items-center lg:gap-4 mb-3"
+                  >
+                    <input type="radio" name="shoe-type" id="" />
+                    <label
+                      class="lg:text-xs lg:font-normal lg:text-gray-800"
+                      for=""
+                      >Shoe type</label
+                    >
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- End Show Filter block -->
+          <!-- Products -->
+          <div
+            id="productsBlock"
+            class="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4 lg:w-full lg:duration-700 lg:ease-in-out lg:transition-discrete"
+          >
+            <!-- Product card -->
+            <div class="">
+              <div class="w-full relative">
+                <img
+                  class="w-full h-full object-cover object-center block overflow-hidden"
+                  src="./src/images/shoes5.jpg"
+                  alt=""
+                />
+                <!-- Free delivery block -->
+                <div class="bg-white shadow p-1 w-fit absolute bottom-0 left-0">
+                  <span class="text-xs font-medium block uppercase"
+                    >Free delivery</span
+                  >
+                </div>
+                <!-- heart icon | Whish list -->
+                <span
+                  class="w-5 h-5 block absolute top-2 right-2 cursor-pointer sm:w-6 sm:h-6 md:w-8 md:h-8"
+                >
+                  <img
+                    class="w-full h-full object-cover object-center block overflow-hidden"
+                    src="./src/svgs/heart.svg"
+                    alt="heart icon"
+                  />
+                </span>
+              </div>
+              <div class="block p-2 bg-red-300">
+                <span class="text-xs font-normal block text-center uppercase"
+                  >Back in Stock</span
+                >
+              </div>
+              <div
+                class="w-full flex flex-col justify-start items-start gap-2 py-1"
+              >
+                <h4 class="text-xs font-medium text-gray-950">adidas</h4>
+                <p class="text-xs font-normal text-gray-800">
+                  Samba OG Trainers
+                </p>
+                <p class="text-xs font-normal text-gray-800">
+                  Leopard Preloved Red Cream
+                </p>
+                <div class="w-full flex justify-start items-center gap-2">
+                  <p class="text-red-600 text-xs font-normal">$100.00</p>
+                  <p class="text-gray-600 text-xs font-normal hidden">
+                    $100.00
+                  </p>
+                  <p class="text-green-700 text-xs font-normal hidden">
+                    Save 35%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="">
+              <div class="w-full relative">
+                <img
+                  class="w-full h-full object-cover object-center block overflow-hidden"
+                  src="./src/images/shoes5.jpg"
+                  alt=""
+                />
+                <!-- Free delivery block -->
+                <div class="bg-white shadow p-1 w-fit absolute bottom-0 left-0">
+                  <span class="text-xs font-medium block uppercase"
+                    >Free delivery</span
+                  >
+                </div>
+                <!-- heart icon | Whish list -->
+                <span
+                  class="w-5 h-5 block absolute top-2 right-2 cursor-pointer sm:w-6 sm:h-6 md:w-8 md:h-8"
+                >
+                  <img
+                    class="w-full h-full object-cover object-center block overflow-hidden"
+                    src="./src/svgs/heart.svg"
+                    alt="heart icon"
+                  />
+                </span>
+              </div>
+              <div class="block p-2 bg-red-300">
+                <span class="text-xs font-normal block text-center uppercase"
+                  >Back in Stock</span
+                >
+              </div>
+              <div
+                class="w-full flex flex-col justify-start items-start gap-2 py-1"
+              >
+                <h4 class="text-xs font-medium text-gray-950">adidas</h4>
+                <p class="text-xs font-normal text-gray-800">
+                  Samba OG Trainers
+                </p>
+                <p class="text-xs font-normal text-gray-800">
+                  Leopard Preloved Red Cream
+                </p>
+                <div class="w-full flex justify-start items-center gap-2">
+                  <p class="text-red-600 text-xs font-normal">$100.00</p>
+                  <p class="text-gray-600 text-xs font-normal hidden">
+                    $100.00
+                  </p>
+                  <p class="text-green-700 text-xs font-normal hidden">
+                    Save 35%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="">
+              <div class="w-full relative">
+                <img
+                  class="w-full h-full object-cover object-center block overflow-hidden"
+                  src="./src/images/shoes5.jpg"
+                  alt=""
+                />
+                <!-- Free delivery block -->
+                <div class="bg-white shadow p-1 w-fit absolute bottom-0 left-0">
+                  <span class="text-xs font-medium block uppercase"
+                    >Free delivery</span
+                  >
+                </div>
+                <!-- heart icon | Whish list -->
+                <span
+                  class="w-5 h-5 block absolute top-2 right-2 cursor-pointer sm:w-6 sm:h-6 md:w-8 md:h-8"
+                >
+                  <img
+                    class="w-full h-full object-cover object-center block overflow-hidden"
+                    src="./src/svgs/heart.svg"
+                    alt="heart icon"
+                  />
+                </span>
+              </div>
+              <div class="block p-2 bg-red-300">
+                <span class="text-xs font-normal block text-center uppercase"
+                  >Back in Stock</span
+                >
+              </div>
+              <div
+                class="w-full flex flex-col justify-start items-start gap-2 py-1"
+              >
+                <h4 class="text-xs font-medium text-gray-950">adidas</h4>
+                <p class="text-xs font-normal text-gray-800">
+                  Samba OG Trainers
+                </p>
+                <p class="text-xs font-normal text-gray-800">
+                  Leopard Preloved Red Cream
+                </p>
+                <div class="w-full flex justify-start items-center gap-2">
+                  <p class="text-red-600 text-xs font-normal">$100.00</p>
+                  <p class="text-gray-600 text-xs font-normal hidden">
+                    $100.00
+                  </p>
+                  <p class="text-green-700 text-xs font-normal hidden">
+                    Save 35%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="">
+              <div class="w-full relative">
+                <img
+                  class="w-full h-full object-cover object-center block overflow-hidden"
+                  src="./src/images/shoes5.jpg"
+                  alt=""
+                />
+                <!-- Free delivery block -->
+                <div class="bg-white shadow p-1 w-fit absolute bottom-0 left-0">
+                  <span class="text-xs font-medium block uppercase"
+                    >Free delivery</span
+                  >
+                </div>
+                <!-- heart icon | Whish list -->
+                <span
+                  class="w-5 h-5 block absolute top-2 right-2 cursor-pointer sm:w-6 sm:h-6 md:w-8 md:h-8"
+                >
+                  <img
+                    class="w-full h-full object-cover object-center block overflow-hidden"
+                    src="./src/svgs/heart.svg"
+                    alt="heart icon"
+                  />
+                </span>
+              </div>
+              <div class="block p-2 bg-red-300">
+                <span class="text-xs font-normal block text-center uppercase"
+                  >Back in Stock</span
+                >
+              </div>
+              <div
+                class="w-full flex flex-col justify-start items-start gap-2 py-1"
+              >
+                <h4 class="text-xs font-medium text-gray-950">adidas</h4>
+                <p class="text-xs font-normal text-gray-800">
+                  Samba OG Trainers
+                </p>
+                <p class="text-xs font-normal text-gray-800">
+                  Leopard Preloved Red Cream
+                </p>
+                <div class="w-full flex justify-start items-center gap-2">
+                  <p class="text-red-600 text-xs font-normal">$100.00</p>
+                  <p class="text-gray-600 text-xs font-normal hidden">
+                    $100.00
+                  </p>
+                  <p class="text-green-700 text-xs font-normal hidden">
+                    Save 35%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="">
+              <div class="w-full relative">
+                <img
+                  class="w-full h-full object-cover object-center block overflow-hidden"
+                  src="./src/images/shoes5.jpg"
+                  alt=""
+                />
+                <!-- Free delivery block -->
+                <div class="bg-white shadow p-1 w-fit absolute bottom-0 left-0">
+                  <span class="text-xs font-medium block uppercase"
+                    >Free delivery</span
+                  >
+                </div>
+                <!-- heart icon | Whish list -->
+                <span
+                  class="w-5 h-5 block absolute top-2 right-2 cursor-pointer sm:w-6 sm:h-6 md:w-8 md:h-8"
+                >
+                  <img
+                    class="w-full h-full object-cover object-center block overflow-hidden"
+                    src="./src/svgs/heart.svg"
+                    alt="heart icon"
+                  />
+                </span>
+              </div>
+              <div class="block p-2 bg-red-300">
+                <span class="text-xs font-normal block text-center uppercase"
+                  >Back in Stock</span
+                >
+              </div>
+              <div
+                class="w-full flex flex-col justify-start items-start gap-2 py-1"
+              >
+                <h4 class="text-xs font-medium text-gray-950">adidas</h4>
+                <p class="text-xs font-normal text-gray-800">
+                  Samba OG Trainers
+                </p>
+                <p class="text-xs font-normal text-gray-800">
+                  Leopard Preloved Red Cream
+                </p>
+                <div class="w-full flex justify-start items-center gap-2">
+                  <p class="text-red-600 text-xs font-normal">$100.00</p>
+                  <p class="text-gray-600 text-xs font-normal hidden">
+                    $100.00
+                  </p>
+                  <p class="text-green-700 text-xs font-normal hidden">
+                    Save 35%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="">
+              <div class="w-full relative">
+                <img
+                  class="w-full h-full object-cover object-center block overflow-hidden"
+                  src="./src/images/shoes5.jpg"
+                  alt=""
+                />
+                <!-- Free delivery block -->
+                <div class="bg-white shadow p-1 w-fit absolute bottom-0 left-0">
+                  <span class="text-xs font-medium block uppercase"
+                    >Free delivery</span
+                  >
+                </div>
+                <!-- heart icon | Whish list -->
+                <span
+                  class="w-5 h-5 block absolute top-2 right-2 cursor-pointer sm:w-6 sm:h-6 md:w-8 md:h-8"
+                >
+                  <img
+                    class="w-full h-full object-cover object-center block overflow-hidden"
+                    src="./src/svgs/heart.svg"
+                    alt="heart icon"
+                  />
+                </span>
+              </div>
+              <div class="block p-2 bg-red-300">
+                <span class="text-xs font-normal block text-center uppercase"
+                  >Back in Stock</span
+                >
+              </div>
+              <div
+                class="w-full flex flex-col justify-start items-start gap-2 py-1"
+              >
+                <h4 class="text-xs font-medium text-gray-950">adidas</h4>
+                <p class="text-xs font-normal text-gray-800">
+                  Samba OG Trainers
+                </p>
+                <p class="text-xs font-normal text-gray-800">
+                  Leopard Preloved Red Cream
+                </p>
+                <div class="w-full flex justify-start items-center gap-2">
+                  <p class="text-red-600 text-xs font-normal">$100.00</p>
+                  <p class="text-gray-600 text-xs font-normal hidden">
+                    $100.00
+                  </p>
+                  <p class="text-green-700 text-xs font-normal hidden">
+                    Save 35%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="">
+              <div class="w-full relative">
+                <img
+                  class="w-full h-full object-cover object-center block overflow-hidden"
+                  src="./src/images/shoes5.jpg"
+                  alt=""
+                />
+                <!-- Free delivery block -->
+                <div class="bg-white shadow p-1 w-fit absolute bottom-0 left-0">
+                  <span class="text-xs font-medium block uppercase"
+                    >Free delivery</span
+                  >
+                </div>
+                <!-- heart icon | Whish list -->
+                <span
+                  class="w-5 h-5 block absolute top-2 right-2 cursor-pointer sm:w-6 sm:h-6 md:w-8 md:h-8"
+                >
+                  <img
+                    class="w-full h-full object-cover object-center block overflow-hidden"
+                    src="./src/svgs/heart.svg"
+                    alt="heart icon"
+                  />
+                </span>
+              </div>
+              <div class="block p-2 bg-red-300">
+                <span class="text-xs font-normal block text-center uppercase"
+                  >Back in Stock</span
+                >
+              </div>
+              <div
+                class="w-full flex flex-col justify-start items-start gap-2 py-1"
+              >
+                <h4 class="text-xs font-medium text-gray-950">adidas</h4>
+                <p class="text-xs font-normal text-gray-800">
+                  Samba OG Trainers
+                </p>
+                <p class="text-xs font-normal text-gray-800">
+                  Leopard Preloved Red Cream
+                </p>
+                <div class="w-full flex justify-start items-center gap-2">
+                  <p class="text-red-600 text-xs font-normal">$100.00</p>
+                  <p class="text-gray-600 text-xs font-normal hidden">
+                    $100.00
+                  </p>
+                  <p class="text-green-700 text-xs font-normal hidden">
+                    Save 35%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="">
+              <div class="w-full relative">
+                <img
+                  class="w-full h-full object-cover object-center block overflow-hidden"
+                  src="./src/images/shoes5.jpg"
+                  alt=""
+                />
+                <!-- Free delivery block -->
+                <div class="bg-white shadow p-1 w-fit absolute bottom-0 left-0">
+                  <span class="text-xs font-medium block uppercase"
+                    >Free delivery</span
+                  >
+                </div>
+                <!-- heart icon | Whish list -->
+                <span
+                  class="w-5 h-5 block absolute top-2 right-2 cursor-pointer sm:w-6 sm:h-6 md:w-8 md:h-8"
+                >
+                  <img
+                    class="w-full h-full object-cover object-center block overflow-hidden"
+                    src="./src/svgs/heart.svg"
+                    alt="heart icon"
+                  />
+                </span>
+              </div>
+              <div class="block p-2 bg-red-300">
+                <span class="text-xs font-normal block text-center uppercase"
+                  >Back in Stock</span
+                >
+              </div>
+              <div
+                class="w-full flex flex-col justify-start items-start gap-2 py-1"
+              >
+                <h4 class="text-xs font-medium text-gray-950">adidas</h4>
+                <p class="text-xs font-normal text-gray-800">
+                  Samba OG Trainers
+                </p>
+                <p class="text-xs font-normal text-gray-800">
+                  Leopard Preloved Red Cream
+                </p>
+                <div class="w-full flex justify-start items-center gap-2">
+                  <p class="text-red-600 text-xs font-normal">$100.00</p>
+                  <p class="text-gray-600 text-xs font-normal hidden">
+                    $100.00
+                  </p>
+                  <p class="text-green-700 text-xs font-normal hidden">
+                    Save 35%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="">
+              <div class="w-full relative">
+                <img
+                  class="w-full h-full object-cover object-center block overflow-hidden"
+                  src="./src/images/shoes5.jpg"
+                  alt=""
+                />
+                <!-- Free delivery block -->
+                <div class="bg-white shadow p-1 w-fit absolute bottom-0 left-0">
+                  <span class="text-xs font-medium block uppercase"
+                    >Free delivery</span
+                  >
+                </div>
+                <!-- heart icon | Whish list -->
+                <span
+                  class="w-5 h-5 block absolute top-2 right-2 cursor-pointer sm:w-6 sm:h-6 md:w-8 md:h-8"
+                >
+                  <img
+                    class="w-full h-full object-cover object-center block overflow-hidden"
+                    src="./src/svgs/heart.svg"
+                    alt="heart icon"
+                  />
+                </span>
+              </div>
+              <div class="block p-2 bg-red-300">
+                <span class="text-xs font-normal block text-center uppercase"
+                  >Back in Stock</span
+                >
+              </div>
+              <div
+                class="w-full flex flex-col justify-start items-start gap-2 py-1"
+              >
+                <h4 class="text-xs font-medium text-gray-950">adidas</h4>
+                <p class="text-xs font-normal text-gray-800">
+                  Samba OG Trainers
+                </p>
+                <p class="text-xs font-normal text-gray-800">
+                  Leopard Preloved Red Cream
+                </p>
+                <div class="w-full flex justify-start items-center gap-2">
+                  <p class="text-red-600 text-xs font-normal">$100.00</p>
+                  <p class="text-gray-600 text-xs font-normal hidden">
+                    $100.00
+                  </p>
+                  <p class="text-green-700 text-xs font-normal hidden">
+                    Save 35%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="">
+              <div class="w-full relative">
+                <img
+                  class="w-full h-full object-cover object-center block overflow-hidden"
+                  src="./src/images/shoes5.jpg"
+                  alt=""
+                />
+                <!-- Free delivery block -->
+                <div class="bg-white shadow p-1 w-fit absolute bottom-0 left-0">
+                  <span class="text-xs font-medium block uppercase"
+                    >Free delivery</span
+                  >
+                </div>
+                <!-- heart icon | Whish list -->
+                <span
+                  class="w-5 h-5 block absolute top-2 right-2 cursor-pointer sm:w-6 sm:h-6 md:w-8 md:h-8"
+                >
+                  <img
+                    class="w-full h-full object-cover object-center block overflow-hidden"
+                    src="./src/svgs/heart.svg"
+                    alt="heart icon"
+                  />
+                </span>
+              </div>
+              <div class="block p-2 bg-red-300">
+                <span class="text-xs font-normal block text-center uppercase"
+                  >Back in Stock</span
+                >
+              </div>
+              <div
+                class="w-full flex flex-col justify-start items-start gap-2 py-1"
+              >
+                <h4 class="text-xs font-medium text-gray-950">adidas</h4>
+                <p class="text-xs font-normal text-gray-800">
+                  Samba OG Trainers
+                </p>
+                <p class="text-xs font-normal text-gray-800">
+                  Leopard Preloved Red Cream
+                </p>
+                <div class="w-full flex justify-start items-center gap-2">
+                  <p class="text-red-600 text-xs font-normal">$100.00</p>
+                  <p class="text-gray-600 text-xs font-normal hidden">
+                    $100.00
+                  </p>
+                  <p class="text-green-700 text-xs font-normal hidden">
+                    Save 35%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="">
+              <div class="w-full relative">
+                <img
+                  class="w-full h-full object-cover object-center block overflow-hidden"
+                  src="./src/images/shoes5.jpg"
+                  alt=""
+                />
+                <!-- Free delivery block -->
+                <div class="bg-white shadow p-1 w-fit absolute bottom-0 left-0">
+                  <span class="text-xs font-medium block uppercase"
+                    >Free delivery</span
+                  >
+                </div>
+                <!-- heart icon | Whish list -->
+                <span
+                  class="w-5 h-5 block absolute top-2 right-2 cursor-pointer sm:w-6 sm:h-6 md:w-8 md:h-8"
+                >
+                  <img
+                    class="w-full h-full object-cover object-center block overflow-hidden"
+                    src="./src/svgs/heart.svg"
+                    alt="heart icon"
+                  />
+                </span>
+              </div>
+              <div class="block p-2 bg-red-300">
+                <span class="text-xs font-normal block text-center uppercase"
+                  >Back in Stock</span
+                >
+              </div>
+              <div
+                class="w-full flex flex-col justify-start items-start gap-2 py-1"
+              >
+                <h4 class="text-xs font-medium text-gray-950">adidas</h4>
+                <p class="text-xs font-normal text-gray-800">
+                  Samba OG Trainers
+                </p>
+                <p class="text-xs font-normal text-gray-800">
+                  Leopard Preloved Red Cream
+                </p>
+                <div class="w-full flex justify-start items-center gap-2">
+                  <p class="text-red-600 text-xs font-normal">$100.00</p>
+                  <p class="text-gray-600 text-xs font-normal hidden">
+                    $100.00
+                  </p>
+                  <p class="text-green-700 text-xs font-normal hidden">
+                    Save 35%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="">
+              <div class="w-full relative">
+                <img
+                  class="w-full h-full object-cover object-center block overflow-hidden"
+                  src="./src/images/shoes5.jpg"
+                  alt=""
+                />
+                <!-- Free delivery block -->
+                <div class="bg-white shadow p-1 w-fit absolute bottom-0 left-0">
+                  <span class="text-xs font-medium block uppercase"
+                    >Free delivery</span
+                  >
+                </div>
+                <!-- heart icon | Whish list -->
+                <span
+                  class="w-5 h-5 block absolute top-2 right-2 cursor-pointer sm:w-6 sm:h-6 md:w-8 md:h-8"
+                >
+                  <img
+                    class="w-full h-full object-cover object-center block overflow-hidden"
+                    src="./src/svgs/heart.svg"
+                    alt="heart icon"
+                  />
+                </span>
+              </div>
+              <div class="block p-2 bg-red-300">
+                <span class="text-xs font-normal block text-center uppercase"
+                  >Back in Stock</span
+                >
+              </div>
+              <div
+                class="w-full flex flex-col justify-start items-start gap-2 py-1"
+              >
+                <h4 class="text-xs font-medium text-gray-950">adidas</h4>
+                <p class="text-xs font-normal text-gray-800">
+                  Samba OG Trainers
+                </p>
+                <p class="text-xs font-normal text-gray-800">
+                  Leopard Preloved Red Cream
+                </p>
+                <div class="w-full flex justify-start items-center gap-2">
+                  <p class="text-red-600 text-xs font-normal">$100.00</p>
+                  <p class="text-gray-600 text-xs font-normal hidden">
+                    $100.00
+                  </p>
+                  <p class="text-green-700 text-xs font-normal hidden">
+                    Save 35%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="">
+              <div class="w-full relative">
+                <img
+                  class="w-full h-full object-cover object-center block overflow-hidden"
+                  src="./src/images/shoes5.jpg"
+                  alt=""
+                />
+                <!-- Free delivery block -->
+                <div class="bg-white shadow p-1 w-fit absolute bottom-0 left-0">
+                  <span class="text-xs font-medium block uppercase"
+                    >Free delivery</span
+                  >
+                </div>
+                <!-- heart icon | Whish list -->
+                <span
+                  class="w-5 h-5 block absolute top-2 right-2 cursor-pointer sm:w-6 sm:h-6 md:w-8 md:h-8"
+                >
+                  <img
+                    class="w-full h-full object-cover object-center block overflow-hidden"
+                    src="./src/svgs/heart.svg"
+                    alt="heart icon"
+                  />
+                </span>
+              </div>
+              <div class="block p-2 bg-red-300">
+                <span class="text-xs font-normal block text-center uppercase"
+                  >Back in Stock</span
+                >
+              </div>
+              <div
+                class="w-full flex flex-col justify-start items-start gap-2 py-1"
+              >
+                <h4 class="text-xs font-medium text-gray-950">adidas</h4>
+                <p class="text-xs font-normal text-gray-800">
+                  Samba OG Trainers
+                </p>
+                <p class="text-xs font-normal text-gray-800">
+                  Leopard Preloved Red Cream
+                </p>
+                <div class="w-full flex justify-start items-center gap-2">
+                  <p class="text-red-600 text-xs font-normal">$100.00</p>
+                  <p class="text-gray-600 text-xs font-normal hidden">
+                    $100.00
+                  </p>
+                  <p class="text-green-700 text-xs font-normal hidden">
+                    Save 35%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="">
+              <div class="w-full relative">
+                <img
+                  class="w-full h-full object-cover object-center block overflow-hidden"
+                  src="./src/images/shoes5.jpg"
+                  alt=""
+                />
+                <!-- Free delivery block -->
+                <div class="bg-white shadow p-1 w-fit absolute bottom-0 left-0">
+                  <span class="text-xs font-medium block uppercase"
+                    >Free delivery</span
+                  >
+                </div>
+                <!-- heart icon | Whish list -->
+                <span
+                  class="w-5 h-5 block absolute top-2 right-2 cursor-pointer sm:w-6 sm:h-6 md:w-8 md:h-8"
+                >
+                  <img
+                    class="w-full h-full object-cover object-center block overflow-hidden"
+                    src="./src/svgs/heart.svg"
+                    alt="heart icon"
+                  />
+                </span>
+              </div>
+              <div class="block p-2 bg-red-300">
+                <span class="text-xs font-normal block text-center uppercase"
+                  >Back in Stock</span
+                >
+              </div>
+              <div
+                class="w-full flex flex-col justify-start items-start gap-2 py-1"
+              >
+                <h4 class="text-xs font-medium text-gray-950">adidas</h4>
+                <p class="text-xs font-normal text-gray-800">
+                  Samba OG Trainers
+                </p>
+                <p class="text-xs font-normal text-gray-800">
+                  Leopard Preloved Red Cream
+                </p>
+                <div class="w-full flex justify-start items-center gap-2">
+                  <p class="text-red-600 text-xs font-normal">$100.00</p>
+                  <p class="text-gray-600 text-xs font-normal hidden">
+                    $100.00
+                  </p>
+                  <p class="text-green-700 text-xs font-normal hidden">
+                    Save 35%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="">
+              <div class="w-full relative">
+                <img
+                  class="w-full h-full object-cover object-center block overflow-hidden"
+                  src="./src/images/shoes5.jpg"
+                  alt=""
+                />
+                <!-- Free delivery block -->
+                <div class="bg-white shadow p-1 w-fit absolute bottom-0 left-0">
+                  <span class="text-xs font-medium block uppercase"
+                    >Free delivery</span
+                  >
+                </div>
+                <!-- heart icon | Whish list -->
+                <span
+                  class="w-5 h-5 block absolute top-2 right-2 cursor-pointer sm:w-6 sm:h-6 md:w-8 md:h-8"
+                >
+                  <img
+                    class="w-full h-full object-cover object-center block overflow-hidden"
+                    src="./src/svgs/heart.svg"
+                    alt="heart icon"
+                  />
+                </span>
+              </div>
+              <div class="block p-2 bg-red-300">
+                <span class="text-xs font-normal block text-center uppercase"
+                  >Back in Stock</span
+                >
+              </div>
+              <div
+                class="w-full flex flex-col justify-start items-start gap-2 py-1"
+              >
+                <h4 class="text-xs font-medium text-gray-950">adidas</h4>
+                <p class="text-xs font-normal text-gray-800">
+                  Samba OG Trainers
+                </p>
+                <p class="text-xs font-normal text-gray-800">
+                  Leopard Preloved Red Cream
+                </p>
+                <div class="w-full flex justify-start items-center gap-2">
+                  <p class="text-red-600 text-xs font-normal">$100.00</p>
+                  <p class="text-gray-600 text-xs font-normal hidden">
+                    $100.00
+                  </p>
+                  <p class="text-green-700 text-xs font-normal hidden">
+                    Save 35%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="">
+              <div class="w-full relative">
+                <img
+                  class="w-full h-full object-cover object-center block overflow-hidden"
+                  src="./src/images/shoes5.jpg"
+                  alt=""
+                />
+                <!-- Free delivery block -->
+                <div class="bg-white shadow p-1 w-fit absolute bottom-0 left-0">
+                  <span class="text-xs font-medium block uppercase"
+                    >Free delivery</span
+                  >
+                </div>
+                <!-- heart icon | Whish list -->
+                <span
+                  class="w-5 h-5 block absolute top-2 right-2 cursor-pointer sm:w-6 sm:h-6 md:w-8 md:h-8"
+                >
+                  <img
+                    class="w-full h-full object-cover object-center block overflow-hidden"
+                    src="./src/svgs/heart.svg"
+                    alt="heart icon"
+                  />
+                </span>
+              </div>
+              <div class="block p-2 bg-red-300">
+                <span class="text-xs font-normal block text-center uppercase"
+                  >Back in Stock</span
+                >
+              </div>
+              <div
+                class="w-full flex flex-col justify-start items-start gap-2 py-1"
+              >
+                <h4 class="text-xs font-medium text-gray-950">adidas</h4>
+                <p class="text-xs font-normal text-gray-800">
+                  Samba OG Trainers
+                </p>
+                <p class="text-xs font-normal text-gray-800">
+                  Leopard Preloved Red Cream
+                </p>
+                <div class="w-full flex justify-start items-center gap-2">
+                  <p class="text-red-600 text-xs font-normal">$100.00</p>
+                  <p class="text-gray-600 text-xs font-normal hidden">
+                    $100.00
+                  </p>
+                  <p class="text-green-700 text-xs font-normal hidden">
+                    Save 35%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="">
+              <div class="w-full relative">
+                <img
+                  class="w-full h-full object-cover object-center block overflow-hidden"
+                  src="./src/images/shoes5.jpg"
+                  alt=""
+                />
+                <!-- Free delivery block -->
+                <div class="bg-white shadow p-1 w-fit absolute bottom-0 left-0">
+                  <span class="text-xs font-medium block uppercase"
+                    >Free delivery</span
+                  >
+                </div>
+                <!-- heart icon | Whish list -->
+                <span
+                  class="w-5 h-5 block absolute top-2 right-2 cursor-pointer sm:w-6 sm:h-6 md:w-8 md:h-8"
+                >
+                  <img
+                    class="w-full h-full object-cover object-center block overflow-hidden"
+                    src="./src/svgs/heart.svg"
+                    alt="heart icon"
+                  />
+                </span>
+              </div>
+              <div class="block p-2 bg-red-300">
+                <span class="text-xs font-normal block text-center uppercase"
+                  >Back in Stock</span
+                >
+              </div>
+              <div
+                class="w-full flex flex-col justify-start items-start gap-2 py-1"
+              >
+                <h4 class="text-xs font-medium text-gray-950">adidas</h4>
+                <p class="text-xs font-normal text-gray-800">
+                  Samba OG Trainers
+                </p>
+                <p class="text-xs font-normal text-gray-800">
+                  Leopard Preloved Red Cream
+                </p>
+                <div class="w-full flex justify-start items-center gap-2">
+                  <p class="text-red-600 text-xs font-normal">$100.00</p>
+                  <p class="text-gray-600 text-xs font-normal hidden">
+                    $100.00
+                  </p>
+                  <p class="text-green-700 text-xs font-normal hidden">
+                    Save 35%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="">
+              <div class="w-full relative">
+                <img
+                  class="w-full h-full object-cover object-center block overflow-hidden"
+                  src="./src/images/shoes5.jpg"
+                  alt=""
+                />
+                <!-- Free delivery block -->
+                <div class="bg-white shadow p-1 w-fit absolute bottom-0 left-0">
+                  <span class="text-xs font-medium block uppercase"
+                    >Free delivery</span
+                  >
+                </div>
+                <!-- heart icon | Whish list -->
+                <span
+                  class="w-5 h-5 block absolute top-2 right-2 cursor-pointer sm:w-6 sm:h-6 md:w-8 md:h-8"
+                >
+                  <img
+                    class="w-full h-full object-cover object-center block overflow-hidden"
+                    src="./src/svgs/heart.svg"
+                    alt="heart icon"
+                  />
+                </span>
+              </div>
+              <div class="block p-2 bg-red-300">
+                <span class="text-xs font-normal block text-center uppercase"
+                  >Back in Stock</span
+                >
+              </div>
+              <div
+                class="w-full flex flex-col justify-start items-start gap-2 py-1"
+              >
+                <h4 class="text-xs font-medium text-gray-950">adidas</h4>
+                <p class="text-xs font-normal text-gray-800">
+                  Samba OG Trainers
+                </p>
+                <p class="text-xs font-normal text-gray-800">
+                  Leopard Preloved Red Cream
+                </p>
+                <div class="w-full flex justify-start items-center gap-2">
+                  <p class="text-red-600 text-xs font-normal">$100.00</p>
+                  <p class="text-gray-600 text-xs font-normal hidden">
+                    $100.00
+                  </p>
+                  <p class="text-green-700 text-xs font-normal hidden">
+                    Save 35%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="">
+              <div class="w-full relative">
+                <img
+                  class="w-full h-full object-cover object-center block overflow-hidden"
+                  src="./src/images/shoes5.jpg"
+                  alt=""
+                />
+                <!-- Free delivery block -->
+                <div class="bg-white shadow p-1 w-fit absolute bottom-0 left-0">
+                  <span class="text-xs font-medium block uppercase"
+                    >Free delivery</span
+                  >
+                </div>
+                <!-- heart icon | Whish list -->
+                <span
+                  class="w-5 h-5 block absolute top-2 right-2 cursor-pointer sm:w-6 sm:h-6 md:w-8 md:h-8"
+                >
+                  <img
+                    class="w-full h-full object-cover object-center block overflow-hidden"
+                    src="./src/svgs/heart.svg"
+                    alt="heart icon"
+                  />
+                </span>
+              </div>
+              <div class="block p-2 bg-red-300">
+                <span class="text-xs font-normal block text-center uppercase"
+                  >Back in Stock</span
+                >
+              </div>
+              <div
+                class="w-full flex flex-col justify-start items-start gap-2 py-1"
+              >
+                <h4 class="text-xs font-medium text-gray-950">adidas</h4>
+                <p class="text-xs font-normal text-gray-800">
+                  Samba OG Trainers
+                </p>
+                <p class="text-xs font-normal text-gray-800">
+                  Leopard Preloved Red Cream
+                </p>
+                <div class="w-full flex justify-start items-center gap-2">
+                  <p class="text-red-600 text-xs font-normal">$100.00</p>
+                  <p class="text-gray-600 text-xs font-normal hidden">
+                    $100.00
+                  </p>
+                  <p class="text-green-700 text-xs font-normal hidden">
+                    Save 35%
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="">
+              <div class="w-full relative">
+                <img
+                  class="w-full h-full object-cover object-center block overflow-hidden"
+                  src="./src/images/shoes5.jpg"
+                  alt=""
+                />
+                <!-- Free delivery block -->
+                <div class="bg-white shadow p-1 w-fit absolute bottom-0 left-0">
+                  <span class="text-xs font-medium block uppercase"
+                    >Free delivery</span
+                  >
+                </div>
+                <!-- heart icon | Whish list -->
+                <span
+                  class="w-5 h-5 block absolute top-2 right-2 cursor-pointer sm:w-6 sm:h-6 md:w-8 md:h-8"
+                >
+                  <img
+                    class="w-full h-full object-cover object-center block overflow-hidden"
+                    src="./src/svgs/heart.svg"
+                    alt="heart icon"
+                  />
+                </span>
+              </div>
+              <div class="block p-2 bg-red-300">
+                <span class="text-xs font-normal block text-center uppercase"
+                  >Back in Stock</span
+                >
+              </div>
+              <div
+                class="w-full flex flex-col justify-start items-start gap-2 py-1"
+              >
+                <h4 class="text-xs font-medium text-gray-950">adidas</h4>
+                <p class="text-xs font-normal text-gray-800">
+                  Samba OG Trainers
+                </p>
+                <p class="text-xs font-normal text-gray-800">
+                  Leopard Preloved Red Cream
+                </p>
+                <div class="w-full flex justify-start items-center gap-2">
+                  <p class="text-red-600 text-xs font-normal">$100.00</p>
+                  <p class="text-gray-600 text-xs font-normal hidden">
+                    $100.00
+                  </p>
+                  <p class="text-green-700 text-xs font-normal hidden">
+                    Save 35%
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- End Products -->
+        </div>
+        <!-- View number of products -->
+        <!-- <div>
+          <span>Viewed 60 of 1000 products</span>
+        </div> -->
+        <!-- End View number of products -->
+        <!-- Load more products -->
+        <!-- <div>
+          <button>Load more products</button>
+          <a href="#">View all products</a>
+        </div> -->
+        <!-- End Load more products -->
+        <!-- End Collections products -->
+      </div>
+    </section>
+    <!-- End Text and Description -->
+    <!--  -->
+    <!-- Footer -->
+    <div id="footer"></div>
+    <!-- End Footer -->
+
+    <script type="module" src="./js/collection.js"></script>
+  </body>
+</html>
